@@ -3,6 +3,10 @@
  * ======================================
  * USE CASE 1: APPLICATION ENTRY & WELCOME MESSAGE
  *
+ * Description :
+ * This class represents the entry point of the palindrome checker app
+ *
+ * At this stage , the application
  */
 public class PalindromeCheckerApp {
     public static void main(String[] args) {
